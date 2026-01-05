@@ -3,40 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>গল্পের বাকি অংশ</title>
+    <title>গল্পের বাকি অংশ পড়ুন</title>
     <style>
-        body { font-family: 'Hind Siliguri', sans-serif; background-color: #f0f2f5; margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
-        .card { background: white; width: 90%; max-width: 450px; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.2); text-align: center; }
-        .story-img { width: 100%; height: 250px; object-fit: cover; }
+        body { font-family: 'Arial', sans-serif; background-color: #f4f4f9; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .card { background: white; width: 100%; max-width: 400px; border-radius: 15px; box-shadow: 0 8px 25px rgba(0,0,0,0.1); overflow: hidden; text-align: center; }
+        .story-img { width: 100%; height: 220px; object-fit: cover; }
         .content { padding: 25px; }
-        h2 { font-size: 22px; color: #1c1e21; margin-bottom: 15px; }
-        .btn { display: block; padding: 15px; margin: 10px 0; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 18px; transition: 0.3s; }
+        h2 { font-size: 20px; color: #333; margin-bottom: 20px; line-height: 1.4; }
         
-        /* বাটন ১: ড্রপলিঙ্ক (আসল গল্পের জন্য) */
-        .btn-main { background: linear-gradient(45deg, #28a745, #218838); color: white; box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3); }
-        
-        /* বাটন ২: অ্যাডস্টেরা ডাইরেক্ট লিঙ্ক */
-        .btn-second { background: linear-gradient(45deg, #007bff, #0056b3); color: white; box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3); }
-        
-        .btn:hover { transform: translateY(-2px); opacity: 0.9; }
-        .footer-text { font-size: 12px; color: #777; margin-top: 15px; }
+        .locker-btn { 
+            display: inline-block; 
+            width: 100%; 
+            padding: 16px; 
+            background: linear-gradient(45deg, #e91e63, #f44336); 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 10px; 
+            font-weight: bold; 
+            font-size: 18px; 
+            border: none; 
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .locker-btn:hover { transform: scale(1.02); opacity: 0.9; }
+        .footer-text { font-size: 12px; color: #888; margin-top: 15px; }
     </style>
 </head>
 <body>
 
 <div class="card">
-    <img src="https://i.postimg.cc/TwvLDcDf/kolkata-group-sex-panu-kalaka-ta-ya-ta-ra-na-ga-ra-pa-sa-ka-sa-kara-ra-cata-gala-pa.jpg" alt="Story Image" class="story-img">
+    <img src="https://i.postimg.cc/TwvLDcDf/kolkata-group-sex-panu-kalaka-ta-ya-ta-ra-na-ga-ra-pa-sa-ka-sa-kara-ra-cata-gala-pa.jpg" alt="Story Cover" class="story-img">
     
     <div class="content">
-        <h2>গল্পের বাকি অংশটি পড়ার জন্য নিচের বাটনে ক্লিক করুন</h2>
+        <h2>গল্পের পরবর্তী অংশটি পড়তে নিচের বাটনে ক্লিক করুন</h2>
         
-        <a href="https://droplink.co/e1fFXm0H" class="btn btn-main">📖 বাকি অংশ পড়ুন</a>
-
-        <a href="https://flourishingscreencousin.com/zeqz2va5c5?key=b7839752cc99f83557b20066cc790613" class="btn btn-second">🔥 সেরা চটি গল্পের কালেকশন</a>
+        <button class="locker-btn" onclick="lockAndOpen()">📖 বাকি অংশ পড়ুন</button>
         
-        <p class="footer-text">আমাদের সাথে থাকার জন্য ধন্যবাদ</p>
+        <p class="footer-text">বাটনে ক্লিক করে ১০ সেকেন্ড অপেক্ষা করুন...</p>
     </div>
 </div>
+
+<script>
+function lockAndOpen() {
+    // ১. নতুন ট্যাবে Adsterra Direct Link ওপেন হবে (এটি আপনার ইনকাম নিশ্চিত করবে)
+    window.open('https://flourishingscreencousin.com/gzfjvd0xk?key=49fa0f3546d36d2f71663ef52eddefda', '_blank');
+    
+    // ২. বর্তমান ট্যাবটি আপনার ব্লগার সাইটের গল্পে নিয়ে যাবে
+    setTimeout(function() {
+        window.location.href = 'https://meet-ana-holtz-now.blogspot.com/p/blog-page.html';
+    }, 300); // ৩০০ মিলিসেকেন্ড ডিলে যাতে অ্যাড ট্যাবটি আগে ওপেন হতে পারে
+}
+</script>
 
 </body>
 </html>
